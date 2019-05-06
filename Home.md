@@ -6,7 +6,9 @@
 Não há documentação ou requisito. A entrada para esta atividade se dá no surgimento de uma demanda ou empiricamente pelo uso do produto a identificação de algum ponto de melhoria.
 
 ### 1.1.2 Saída
-Criar template para a forma com que as solicitações entrarão no processo.
+Criar aqui template ou até modelo do formulário para a forma com que as solicitações entrarão no processo.
+Definir dados: Nome do Departamento, nome do solicitante, (alguma identificação pessoal?), 
+Descrição da solicitação, descrição dos benefícios gerados
 
 ## 1.2 Analisar solicitação
 
