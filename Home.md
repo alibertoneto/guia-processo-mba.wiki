@@ -1,8 +1,8 @@
-# Gestão de Mudanças
+#1.  Gestão de Mudanças
 
-## Solicitar Mudança
+##1.2.  Solicitar Mudança
 
-### Entrada 
+###1.2.1.  Entrada 
 Não há documentação ou requisito. A entrada para esta atividade se dá no surgimento de uma demanda ou empiricamente pelo uso do produto a identificação de algum ponto de melhoria.
 
 ### Saída
