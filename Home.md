@@ -1,18 +1,20 @@
 # 1.  Gestão de Mudanças
 
-## 1.2.  Solicitar Mudança
+## 1.1.  Solicitar Mudança
 
-### 1.2.1.  Entrada 
+### 1.1.1.  Entrada 
 Não há documentação ou requisito. A entrada para esta atividade se dá no surgimento de uma demanda ou empiricamente pelo uso do produto a identificação de algum ponto de melhoria.
 
-### Saída
+### 1.1.2 Saída
 Criar template para a forma com que as solicitações entrarão no processo.
 
-## Analisar solicitação
+## 1.2 Analisar solicitação
 
-### Entrada 
+### 1.2.1 Entrada 
 A solicitação realizada pelos setores de implantação, suporte ou comercial.
 
-### Saída
-• Modelo de histórias de usuários
-• Modelo de nota para rejeição da solicitação
+### 1.2.2 Saída
+
+1.2.2.1 Modelo de histórias de usuários
+
+1.2.2.2 Modelo de nota para rejeição da solicitação
